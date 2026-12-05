@@ -16,6 +16,21 @@
     ],
     "enabled": true,
     "remarks": "\u5C40\u57DF\u7F51\u4E13\u7528\u89C4\u5219"
+    },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:tailscale.com",
+      "domain:tailscale.io",
+      "domain:ts.net"
+    ],
+    "ip": [
+      "100.64.0.0/10",
+      "fd7a:115c:a1e0::/48",
+      "2620:115:c000::/36"
+    ],
+    "enabled": true,
+    "remarks": "\u5C40\u57DF\u7F51\u4E13\u7528\u89C4\u5219\u00B7Tailscale\u76F4\u8FDE"
   },
   {
     "outboundTag": "block",
