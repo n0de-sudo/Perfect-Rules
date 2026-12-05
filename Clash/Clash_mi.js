@@ -1189,6 +1189,9 @@ function main(config) {
     "Microsoft":
       createRuleProvider("microsoft.yaml"),
 
+    "Tailscale":
+      createRuleProvider("tailscale.yaml"),
+
     "NetworkTest":
       createRuleProvider("network-test.yaml")
 
@@ -1807,6 +1810,7 @@ function main(config) {
   // TikTok
   // Apple
   // Microsoft
+  // Tailscale
   // CN / Private
   // MATCH
   //
@@ -1833,6 +1837,13 @@ function main(config) {
     "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
 
     "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+
+
+    // --------------------------------------------------------------
+    // Tailscale
+    // --------------------------------------------------------------
+
+    "RULE-SET,Tailscale,DIRECT",
 
 
     // --------------------------------------------------------------

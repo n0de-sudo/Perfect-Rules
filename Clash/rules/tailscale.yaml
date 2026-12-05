@@ -1,0 +1,13 @@
+payload:
+  # Tailscale 官网 / 控制面 / DERP 中继（tailscale.com 覆盖 login、controlplane、log、derpN、stun 等）
+  - DOMAIN-SUFFIX,tailscale.com
+  # Tailscale 官网备用域
+  - DOMAIN-SUFFIX,tailscale.io
+  # MagicDNS 节点域名（*.ts.net）
+  - DOMAIN-SUFFIX,ts.net
+  # Tailscale 节点 CGNAT 网段
+  - IP-CIDR,100.64.0.0/10,no-resolve
+  # Tailscale ULA IPv6
+  - IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
+  # Tailscale 公网 IPv6
+  - IP-CIDR6,2620:115:c000::/36,no-resolve

@@ -1,0 +1,14 @@
+# NAME: Tailscale
+# AUTHOR: Perfect-Rules
+# REPO: https://github.com/n0de-sudo/Perfect-Rules
+# DESCRIPTION: Tailscale 组网流量直连（控制面 / DERP 中继 / MagicDNS / 节点网段）
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 1
+# IP-CIDR6: 2
+# TOTAL: 6
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
+IP-CIDR6,2620:115:c000::/36,no-resolve

@@ -134,6 +134,13 @@ rule-providers:
     interval: 86400
     url: "https://cdn.jsdelivr.net/gh/n0de-sudo/Perfect-Rules@main/Clash/rules/software.yaml"
 
+  tailscale:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: "https://cdn.jsdelivr.net/gh/n0de-sudo/Perfect-Rules@main/Clash/rules/tailscale.yaml"
+
 
 # ============================================================
 # Proxy Groups
@@ -384,6 +391,9 @@ rules:
   # 私有地址 / 局域网
   - "GEOSITE,private,DIRECT"
   - "GEOIP,private,DIRECT,no-resolve"
+
+  # Tailscale 组网（控制面 / DERP / MagicDNS / 节点网段）必须直连
+  - "RULE-SET,tailscale,DIRECT"
 
   # 广告
   - "RULE-SET,ads,🛑 广告拦截 [系统]"
